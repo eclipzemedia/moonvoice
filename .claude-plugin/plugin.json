@@ -1,0 +1,16 @@
+{
+  "name": "moonvoice",
+  "version": "0.1.0",
+  "description": "Local voice mode for Claude Code: push to talk, Claude answers in its own voice. Windows, offline, nothing leaves your PC.",
+  "author": { "name": "eclipzemedia" },
+  "homepage": "https://moonvoice.dev",
+  "repository": "https://github.com/eclipzemedia/moonvoice",
+  "license": "LicenseRef-moonvoice",
+  "keywords": ["voice", "speech", "push-to-talk", "tts", "stt", "windows", "offline"],
+  "mcpServers": {
+    "voice": {
+      "command": "cmd",
+      "args": ["/d", "/c", "${CLAUDE_PLUGIN_ROOT}/scripts/run.cmd", "server.py"]
+    }
+  }
+}

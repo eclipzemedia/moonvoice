@@ -1,0 +1,28 @@
+moonvoice License
+
+Copyright (c) 2026 eclipzemedia. All rights reserved.
+
+1. Commercial software. moonvoice is commercial software. You may install and use it only with a valid license
+   (unlock code) purchased from eclipzemedia.
+
+2. Devices and concurrent use. One license may be installed on any number of your own devices. Voice mode runs
+   on one device of a license at a time: starting it on another device pauses it on the first. The license is
+   personal; you may not share, pass on or resell your unlock code.
+
+3. Restrictions. You may not copy, modify, redistribute, sublicense, sell or reverse engineer moonvoice, nor
+   circumvent its license check, except where applicable law allows this despite this restriction.
+
+4. Use restrictions of third-party models. moonvoice uses the model Supertonic 3, licensed under the BigScience
+   Open RAIL-M License (https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE). Its use-based
+   restrictions (paragraph 5 and Attachment A of that license) are part of this license and bind every use of
+   moonvoice: among other things, no use that breaks the law, harms minors, spreads false information to harm
+   others, harasses others, impersonates others without their consent (e.g. deepfakes) or publishes
+   machine-generated content without saying so. The full list is in THIRD_PARTY_NOTICES.md; the English
+   license text prevails. Own voices may only be created from recordings of people who have consented.
+
+5. Third-party components. Third-party components are downloaded during setup and remain under their own
+   licenses, listed in THIRD_PARTY_NOTICES.md.
+
+6. Warranty and liability. The software is provided "as is". To the extent permitted by law, eclipzemedia is not
+   liable for damages arising from its use; mandatory statutory rights, in particular those of consumers, remain
+   unaffected.

@@ -1,0 +1,14 @@
+{
+  "name": "eclipzemedia",
+  "description": "Plugins by eclipzemedia for Claude Code.",
+  "owner": {
+    "name": "eclipzemedia"
+  },
+  "plugins": [
+    {
+      "name": "moonvoice",
+      "source": "./",
+      "description": "Local voice mode for Claude Code: push to talk, Claude answers in its own voice. Windows, offline."
+    }
+  ]
+}

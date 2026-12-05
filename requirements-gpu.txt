@@ -1,0 +1,7 @@
+# NVIDIA GPU: clone voice (Qwen3-TTS) and Whisper on the GPU. torch/torchaudio come from the CUDA index first
+# (scripts/setup.ps1).
+-r requirements.txt
+faster-qwen3-tts==0.5.4
+accelerate==1.12.0
+nvidia-cublas-cu12==12.9.2.10
+nvidia-cudnn-cu12==9.28.1.4

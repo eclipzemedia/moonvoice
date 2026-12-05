@@ -1,0 +1,439 @@
+{
+ "Systran/faster-whisper-small": {
+  "revision": "536b0662742c02347bc0e980a01041f333bce120",
+  "files": [
+   {
+    "path": ".gitattributes",
+    "size": 1477,
+    "sha256": "db7c0371f46f0840b8f25794c1e3321c9b5820a8cb6ba9694a46fc64b8fae5a6",
+    "parts": [
+     "faster-whisper-small--.gitattributes"
+    ]
+   },
+   {
+    "path": "config.json",
+    "size": 2370,
+    "sha256": "b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828",
+    "parts": [
+     "faster-whisper-small--config.json"
+    ]
+   },
+   {
+    "path": "model.bin",
+    "size": 483546902,
+    "sha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+    "parts": [
+     "faster-whisper-small--model.bin"
+    ]
+   },
+   {
+    "path": "README.md",
+    "size": 1998,
+    "sha256": "329373481008c7c38654aff8ecdcf0163c211557cc7ba8e2ef6f2f84b4f75ec8",
+    "parts": [
+     "faster-whisper-small--README.md"
+    ]
+   },
+   {
+    "path": "tokenizer.json",
+    "size": 2203239,
+    "sha256": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+    "parts": [
+     "faster-whisper-small--tokenizer.json"
+    ]
+   },
+   {
+    "path": "vocabulary.txt",
+    "size": 459861,
+    "sha256": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+    "parts": [
+     "faster-whisper-small--vocabulary.txt"
+    ]
+   }
+  ]
+ },
+ "mobiuslabsgmbh/faster-whisper-large-v3-turbo": {
+  "revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+  "files": [
+   {
+    "path": ".gitattributes",
+    "size": 1519,
+    "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+    "parts": [
+     "faster-whisper-large-v3-turbo--.gitattributes"
+    ]
+   },
+   {
+    "path": "config.json",
+    "size": 2263,
+    "sha256": "b0253ea6c0d3bea6b1e19e91a02acfd3b53f4467362efcb5a3e6b16c9b3a9b7e",
+    "parts": [
+     "faster-whisper-large-v3-turbo--config.json"
+    ]
+   },
+   {
+    "path": "model.bin",
+    "size": 1617884929,
+    "sha256": "e76620f83d5f5b69efd3d87e3dc180c1bd21df9fbebacfd4335e5e1efcc018da",
+    "parts": [
+     "faster-whisper-large-v3-turbo--model.bin"
+    ]
+   },
+   {
+    "path": "preprocessor_config.json",
+    "size": 340,
+    "sha256": "7ccc62c6f2765af1f3b46c00c9b5894426835a05021c8b9c01eecb6dfb542711",
+    "parts": [
+     "faster-whisper-large-v3-turbo--preprocessor_config.json"
+    ]
+   },
+   {
+    "path": "README.md",
+    "size": 1445,
+    "sha256": "b3068692728faed23580cce5cd569fc47ff76c690c032b2641ffd5554ea64d8f",
+    "parts": [
+     "faster-whisper-large-v3-turbo--README.md"
+    ]
+   },
+   {
+    "path": "tokenizer.json",
+    "size": 2710337,
+    "sha256": "297b13372ac43916285644fb9687add3cc62ee2a1adb60da3dc25cc94c1871fd",
+    "parts": [
+     "faster-whisper-large-v3-turbo--tokenizer.json"
+    ]
+   },
+   {
+    "path": "vocabulary.json",
+    "size": 1068114,
+    "sha256": "c69260f2ab26d659b7c398f9a2b2b48ed0df16c3b47d7326782fd9cba71690c1",
+    "parts": [
+     "faster-whisper-large-v3-turbo--vocabulary.json"
+    ]
+   }
+  ]
+ },
+ "Qwen/Qwen3-TTS-12Hz-1.7B-Base": {
+  "revision": "fd4b254389122332181a7c3db7f27e918eec64e3",
+  "files": [
+   {
+    "path": ".gitattributes",
+    "size": 1519,
+    "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+    "parts": [
+     "qwen3-tts-12hz-1.7b-base--.gitattributes"
+    ]
+   },
+   {
+    "path": "config.json",
+    "size": 4494,
+    "sha256": "b4f01752d15a488abde3e1ab44723ae4f4b9e68a4037257b098b3737893cc1f9",
+    "parts": [
+     "qwen3-tts-12hz-1.7b-base--config.json"
+    ]
+   },
+   {
+    "path": "generation_config.json",
+    "size": 245,
+    "sha256": "f1b90b4513f3b34c62851049e2492d7b4c5940daf1276f89c82b8ef04127f3aa",
+    "parts": [
+     "qwen3-tts-12hz-1.7b-base--generation_config.json"
+    ]
+   },
+   {
+    "path": "merges.txt",
+    "size": 1671839,
+    "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "parts": [
+     "qwen3-tts-12hz-1.7b-base--merges.txt"
+    ]
+   },
+   {
+    "path": "model.safetensors",
+    "size": 3857413744,
+    "sha256": "38fc7fc51c5e776e840414b6fd443962e9411b9654888fd7913e4da643cb857c",
+    "parts": [
+     "qwen3-tts-12hz-1.7b-base--model.safetensors.001",
+     "qwen3-tts-12hz-1.7b-base--model.safetensors.002"
+    ]
+   },
+   {
+    "path": "preprocessor_config.json",
+    "size": 127,
+    "sha256": "efdde1022ea9d76928bf7a9cd53139138f5ba2e466e837f08f6105ab1af1c119",
+    "parts": [
+     "qwen3-tts-12hz-1.7b-base--preprocessor_config.json"
+    ]
+   },
+   {
+    "path": "README.md",
+    "size": 57817,
+    "sha256": "621b7e88f1867bc03d817176fc1f7f55f4b5a70654b2a07fdcda1e169efb024b",
+    "parts": [
+     "qwen3-tts-12hz-1.7b-base--README.md"
+    ]
+   },
+   {
+    "path": "speech_tokenizer/config.json",
+    "size": 2336,
+    "sha256": "ee65bb901c876664ab8707c487157aa1a6ee57c65969b28fb5ec9dc211e68167",
+    "parts": [
+     "qwen3-tts-12hz-1.7b-base--speech_tokenizer--config.json"
+    ]
+   },
+   {
+    "path": "speech_tokenizer/configuration.json",
+    "size": 76,
+    "sha256": "6bc26d64eb5024b4d1dab5a52371958b429256d6c9d59787f1f5294a54e0cebd",
+    "parts": [
+     "qwen3-tts-12hz-1.7b-base--speech_tokenizer--configuration.json"
+    ]
+   },
+   {
+    "path": "speech_tokenizer/model.safetensors",
+    "size": 682293092,
+    "sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258",
+    "parts": [
+     "qwen3-tts-12hz-1.7b-base--speech_tokenizer--model.safetensors"
+    ]
+   },
+   {
+    "path": "speech_tokenizer/preprocessor_config.json",
+    "size": 234,
+    "sha256": "fcb3805e597e786d4067706e602f6688524640f8d3396790e2e09b5942fcbdfb",
+    "parts": [
+     "qwen3-tts-12hz-1.7b-base--speech_tokenizer--preprocessor_config.json"
+    ]
+   },
+   {
+    "path": "tokenizer_config.json",
+    "size": 7344,
+    "sha256": "dc3c31c3bdaedd5016382bb3cbe07323026775ad51f5a4fb564505992ae4a670",
+    "parts": [
+     "qwen3-tts-12hz-1.7b-base--tokenizer_config.json"
+    ]
+   },
+   {
+    "path": "vocab.json",
+    "size": 2776833,
+    "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "parts": [
+     "qwen3-tts-12hz-1.7b-base--vocab.json"
+    ]
+   }
+  ]
+ },
+ "Supertone/supertonic-3": {
+  "revision": "724fb5abbf5502583fb520898d45929e62f02c0b",
+  "files": [
+   {
+    "path": ".gitattributes",
+    "size": 85,
+    "sha256": "ffda9ef77ab85b9d12041edee241d106a4761b93a25ab5c312eb16450c844080",
+    "parts": [
+     "supertonic-3--.gitattributes"
+    ]
+   },
+   {
+    "path": ".gitignore",
+    "size": 22,
+    "sha256": "0562091e4be77c4262c11672de88360efc6d1819c999612e5d6d0e292baa1eda",
+    "parts": [
+     "supertonic-3--.gitignore"
+    ]
+   },
+   {
+    "path": "config.json",
+    "size": 174,
+    "sha256": "4099082b107a9d4029849ac76b89eca65e03732660969c2babe5bf308c7357f2",
+    "parts": [
+     "supertonic-3--config.json"
+    ]
+   },
+   {
+    "path": "img/metrics/model_size_comparison.png",
+    "size": 94546,
+    "sha256": "c7fcffffdb70b3850f3e3e9552eaf2c263749314f4e39ff9d88e189ce3593322",
+    "parts": [
+     "supertonic-3--img--metrics--model_size_comparison.png"
+    ]
+   },
+   {
+    "path": "img/metrics/runtime_cpu_gpu_latency_memory.png",
+    "size": 262397,
+    "sha256": "a80c0def839ea570b207e06cc1d3d5aa99e58a24dc85b3dda2688b2dd2c79ec0",
+    "parts": [
+     "supertonic-3--img--metrics--runtime_cpu_gpu_latency_memory.png"
+    ]
+   },
+   {
+    "path": "img/metrics/s3_vs_measured_wer_range_voxcpm2.png",
+    "size": 197548,
+    "sha256": "b04a427ca1f7a97b6021ba4c518f3318104d2e85023ac0af3373b844021a1db1",
+    "parts": [
+     "supertonic-3--img--metrics--s3_vs_measured_wer_range_voxcpm2.png"
+    ]
+   },
+   {
+    "path": "img/metrics/supertonic2_vs_3_comparison.png",
+    "size": 161950,
+    "sha256": "b40da99bfe032f8ce4713bb18305842a1a9a23b01a9642992721a4172949fb28",
+    "parts": [
+     "supertonic-3--img--metrics--supertonic2_vs_3_comparison.png"
+    ]
+   },
+   {
+    "path": "img/Supertonic3_HeroImage.png",
+    "size": 1499338,
+    "sha256": "7498880b738494d758a6e37b0c730c46ad0f22775c5076cb0e3ad4062ef8e8be",
+    "parts": [
+     "supertonic-3--img--Supertonic3_HeroImage.png"
+    ]
+   },
+   {
+    "path": "LICENSE",
+    "size": 15007,
+    "sha256": "0d944a9110fed9a9602d60e0423a272903e7bd21ab060490774efc77c2275e9f",
+    "parts": [
+     "supertonic-3--LICENSE"
+    ]
+   },
+   {
+    "path": "onnx/duration_predictor.onnx",
+    "size": 3700147,
+    "sha256": "c3eb91414d5ff8a7a239b7fe9e34e7e2bf8a8140d8375ffb14718b1c639325db",
+    "parts": [
+     "supertonic-3--onnx--duration_predictor.onnx"
+    ]
+   },
+   {
+    "path": "onnx/text_encoder.onnx",
+    "size": 36416150,
+    "sha256": "c7befd5ea8c3119769e8a6c1486c4edc6a3bc8365c67621c881bbb774b9902ff",
+    "parts": [
+     "supertonic-3--onnx--text_encoder.onnx"
+    ]
+   },
+   {
+    "path": "onnx/tts.json",
+    "size": 8253,
+    "sha256": "42078d3aef1cd43ab43021f3c54f47d2d75ceb4e75f627f118890128b06a0d09",
+    "parts": [
+     "supertonic-3--onnx--tts.json"
+    ]
+   },
+   {
+    "path": "onnx/unicode_indexer.json",
+    "size": 277676,
+    "sha256": "9bf7346e43883a81f8645c81224f786d43c5b57f3641f6e7671a7d6c493cb24f",
+    "parts": [
+     "supertonic-3--onnx--unicode_indexer.json"
+    ]
+   },
+   {
+    "path": "onnx/vector_estimator.onnx",
+    "size": 256534781,
+    "sha256": "883ac868ea0275ef0e991524dc64f16b3c0376efd7c320af6b53f5b780d7c61c",
+    "parts": [
+     "supertonic-3--onnx--vector_estimator.onnx"
+    ]
+   },
+   {
+    "path": "onnx/vocoder.onnx",
+    "size": 101424195,
+    "sha256": "085de76dd8e8d5836d6ca66826601f615939218f90e519f70ee8a36ed2a4c4ba",
+    "parts": [
+     "supertonic-3--onnx--vocoder.onnx"
+    ]
+   },
+   {
+    "path": "README.md",
+    "size": 5390,
+    "sha256": "168fda97edbd2a80167b105ff4a3b62a169bc93fe2611b3a5d04ecf983f62438",
+    "parts": [
+     "supertonic-3--README.md"
+    ]
+   },
+   {
+    "path": "voice_styles/F1.json",
+    "size": 292046,
+    "sha256": "bbdec6ee00231c2c742ad05483df5334cab3b52fda3ba38e6a07059c4563dbc2",
+    "parts": [
+     "supertonic-3--voice_styles--F1.json"
+    ]
+   },
+   {
+    "path": "voice_styles/F2.json",
+    "size": 292423,
+    "sha256": "7c722c6a72707b1a77f035d67f0d1351ba187738e06f7683e8c72b1df3477fc6",
+    "parts": [
+     "supertonic-3--voice_styles--F2.json"
+    ]
+   },
+   {
+    "path": "voice_styles/F3.json",
+    "size": 290794,
+    "sha256": "12f6ef2573baa2defa1128069cb59f203e3ab67c92af77b42df8a0e3a2f7c6ab",
+    "parts": [
+     "supertonic-3--voice_styles--F3.json"
+    ]
+   },
+   {
+    "path": "voice_styles/F4.json",
+    "size": 291808,
+    "sha256": "c2fa764c1225a76dfc3e2c73e8aa4f70d9ee48793860eb34c295fff01c2e032b",
+    "parts": [
+     "supertonic-3--voice_styles--F4.json"
+    ]
+   },
+   {
+    "path": "voice_styles/F5.json",
+    "size": 291479,
+    "sha256": "45966e73316415626cf41a7d1c6f3b4c70dbc1ba2bee5c1978ef0ce33244fc8d",
+    "parts": [
+     "supertonic-3--voice_styles--F5.json"
+    ]
+   },
+   {
+    "path": "voice_styles/M1.json",
+    "size": 291748,
+    "sha256": "e35604687f5d23694b8e91593a93eec0e4eca6c0b02bb8ed69139ab2ea6b0a5b",
+    "parts": [
+     "supertonic-3--voice_styles--M1.json"
+    ]
+   },
+   {
+    "path": "voice_styles/M2.json",
+    "size": 292055,
+    "sha256": "b76cbf62bac707c710cf0ae5aba5e31eea1a6339a9734bfae33ab98499534a50",
+    "parts": [
+     "supertonic-3--voice_styles--M2.json"
+    ]
+   },
+   {
+    "path": "voice_styles/M3.json",
+    "size": 290198,
+    "sha256": "ea1ac35ccb91b0d7ecad533a2fbd0eec10c91513d8951e3b25fbba99954e159b",
+    "parts": [
+     "supertonic-3--voice_styles--M3.json"
+    ]
+   },
+   {
+    "path": "voice_styles/M4.json",
+    "size": 291522,
+    "sha256": "ca8eefad4fcd989c9379032ff3e50738adc547eeb5e221b82593a6d7b3bac303",
+    "parts": [
+     "supertonic-3--voice_styles--M4.json"
+    ]
+   },
+   {
+    "path": "voice_styles/M5.json",
+    "size": 291469,
+    "sha256": "dd22b92740314321f8ae11c5e87f8dd60d060f15dd3a632b5adf77f471f77af2",
+    "parts": [
+     "supertonic-3--voice_styles--M5.json"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,55 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cmd",
+            "args": [
+              "/d",
+              "/c",
+              "${CLAUDE_PLUGIN_ROOT}/scripts/run.cmd",
+              "hook.py"
+            ],
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Notification": [
+      {
+        "matcher": "permission_prompt",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cmd",
+            "args": [
+              "/d",
+              "/c",
+              "${CLAUDE_PLUGIN_ROOT}/scripts/run.cmd",
+              "hook.py"
+            ],
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cmd",
+            "args": [
+              "/d",
+              "/c",
+              "${CLAUDE_PLUGIN_ROOT}/scripts/answer.cmd"
+            ],
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

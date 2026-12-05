@@ -1,0 +1,7 @@
+license_server/** text eol=lf
+scripts/run.cmd text eol=crlf
+scripts/answer.cmd text eol=crlf
+web/** text eol=lf
+web/**/*.png binary
+web/**/*.jpg binary
+web/**/*.woff2 binary
