@@ -26,6 +26,10 @@ Hold a key, speak, let go, and hear the answer in its own voice. Speech recognit
 - **Fully local.** Listening and speaking both run on your PC, no cloud.
 - **Currently supported:** Claude Code on Windows 10 / 11 (terminal, VS Code, JetBrains).
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/eclipzemedia/moonvoice/master/.github/assets/moon-colors-en.png" alt="What the colours of the moon in the taskbar mean" width="720">
+</p>
+
 **Install** in Claude Code:
 
 ```
@@ -45,6 +49,10 @@ Taste halten, sprechen, loslassen, und die Antwort kommt mit eigener Stimme. Erk
 - **Sprechtaste.** Standard F9, Unterbrechen jederzeit durch Reden.
 - **Komplett lokal.** Hören und Sprechen laufen beide auf deinem PC, keine Cloud.
 - **Aktuell unterstützt:** Claude Code unter Windows 10 / 11 (Terminal, VS Code, JetBrains).
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/eclipzemedia/moonvoice/master/.github/assets/moon-colors-de.png" alt="Was die Farben des Mondes in der Taskleiste bedeuten" width="720">
+</p>
 
 Installation wie oben. Den Freischaltcode bekommst du nach dem Kauf auf [moonvoice.eclipze.io](https://moonvoice.eclipze.io). Die Einrichtung läuft beim ersten Start von selbst.
 
