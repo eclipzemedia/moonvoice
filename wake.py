@@ -4,7 +4,11 @@ and ends with what the user said via push-to-talk; Claude Code starts a turn whe
 It ends with a notice when the service no longer needs it (voice mode on, wake-up off, tray "moonvoice schließen"). When the
 service just goes away (/mcp reconnect, update), it connects to the new voice service (server.py --host) and keeps
 waiting there, as long as its own Claude Code runs.
-Usage: python wake.py"""
+Usage: python wake.py [plugin data folder]
+The folder is passed on to a voice service this waiter starts (a background task has no CLAUDE_PLUGIN_DATA of its
+own: without it that service would use the shell folder with default settings).
+"""
+import os
 import sys
 import time
 from multiprocessing.connection import Client
@@ -71,4 +75,6 @@ def main() -> str:
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
+    if len(sys.argv) > 1:
+        os.environ["CLAUDE_PLUGIN_DATA"] = sys.argv[1]
     print(main())
