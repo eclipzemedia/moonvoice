@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/eclipzemedia/moonvoice/master/.github/assets/hero.jpg" alt="moonvoice start page" width="720">
+  <img src="https://raw.githubusercontent.com/eclipzemedia/moonvoice/master/.github/assets/hero.png" alt="moonvoice start page" width="720">
 </p>
 
 ## English
