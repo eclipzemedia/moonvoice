@@ -23,7 +23,7 @@
 Hold a key, speak, let go, and hear the answer in its own voice. Speech recognition and voice run on your PC, no recording ever leaves it.
 
 - **Push to talk.** Default key F9, interrupt any time by talking.
-- **Fully local.** Whisper for listening, local voices for speaking, no cloud.
+- **Fully local.** Listening and speaking both run on your PC, no cloud.
 - **Currently supported:** Claude Code on Windows 10 / 11 (terminal, VS Code, JetBrains).
 
 **Install** in Claude Code:
@@ -43,7 +43,7 @@ Details and all settings: [full guide](https://github.com/eclipzemedia/moonvoice
 Taste halten, sprechen, loslassen, und die Antwort kommt mit eigener Stimme. Erkennung und Stimme laufen auf deinem PC, es geht keine Aufnahme ins Internet.
 
 - **Sprechtaste.** Standard F9, Unterbrechen jederzeit durch Reden.
-- **Komplett lokal.** Whisper zum Hören, lokale Stimmen zum Sprechen, keine Cloud.
+- **Komplett lokal.** Hören und Sprechen laufen beide auf deinem PC, keine Cloud.
 - **Aktuell unterstützt:** Claude Code unter Windows 10 / 11 (Terminal, VS Code, JetBrains).
 
 Installation wie oben. Den Freischaltcode bekommst du nach dem Kauf auf [moonvoice.eclipze.io](https://moonvoice.eclipze.io). Die Einrichtung läuft beim ersten Start von selbst.
