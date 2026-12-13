@@ -1,6 +1,6 @@
 {
   "name": "moonvoice",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Local voice mode for Claude Code: push to talk, Claude answers in its own voice. Windows, offline, nothing leaves your PC.",
   "author": { "name": "eclipzemedia" },
   "homepage": "https://moonvoice.dev",

@@ -206,8 +206,12 @@ def _import_core(blob: bytes):
     folder = Path(tempfile.mkdtemp(prefix="moonvoice-core-"))
     with zipfile.ZipFile(io.BytesIO(blob)) as z:
         name = next(n for n in z.namelist() if n.startswith("core.") and n.endswith(".pyd"))
+        expected = hashlib.sha256(z.read(name)).hexdigest()  # the authenticated bytes, before they touch disk
         z.extract(name, folder)
-    spec = importlib.util.spec_from_file_location("core", folder / name)
+    path = folder / name
+    if hashlib.sha256(path.read_bytes()).hexdigest() != expected:  # swapped on disk in the instant after extract
+        raise RuntimeError("core file changed right after extraction")
+    spec = importlib.util.spec_from_file_location("core", path)
     module = importlib.util.module_from_spec(spec)
     sys.modules["core"] = module
     spec.loader.exec_module(module)
